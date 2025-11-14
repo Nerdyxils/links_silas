@@ -9,7 +9,7 @@ function App() {
       items: [
         {
           name: "Book a Call",
-          url: "https://calendly.com/silas-brandgoto/30min",
+          url: "https://calendly.com/silasabiodun25/30min",
           description: "Schedule a 30-minute conversation about your project"
         }
       ]
